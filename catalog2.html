@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Catalogue | Aatmaja Enterprises</title>
+    <meta name="description"
+        content="Browse Consumables, Endodontics, Instruments, Pedodontics, Periodontics, Prosthodontics, Restorative and Surgical from Aatmaja Enterprises, Dombivli.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/catalog2.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="i-tooth" viewBox="0 0 24 24">
+            <path
+                d="M7.5 3.5c-2 0-3.5 1.6-3.5 4 0 1.8.8 3 1.2 4.6.5 2 .6 4.4 1.5 7.4.2.7.9 1.1 1.5.9.7-.2 1-.9 1.2-1.6.3-1.3.9-2.8 2.6-2.8s2.3 1.5 2.6 2.8c.2.7.5 1.4 1.2 1.6.6.2 1.3-.2 1.5-.9.9-3 1-5.4 1.5-7.4.4-1.6 1.2-2.8 1.2-4.6 0-2.4-1.5-4-3.5-4-1.8 0-2.8.9-4.5.9s-2.7-.9-4.5-.9z" />
+        </symbol>
+        <symbol id="i-zap" viewBox="0 0 24 24">
+            <path
+                d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z" />
+        </symbol>
+        <symbol id="i-scissors" viewBox="0 0 24 24">
+            <circle cx="6" cy="6" r="3" />
+            <circle cx="6" cy="18" r="3" />
+            <path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12" />
+        </symbol>
+        <symbol id="i-package" viewBox="0 0 24 24">
+            <path
+                d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" />
+            <path d="M12 22V12M3.29 7 12 12l8.71-5" />
+        </symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24">
+            <path
+                d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+            <path d="m9 12 2 2 4-4" />
+        </symbol>
+        <symbol id="i-message" viewBox="0 0 24 24">
+            <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z" />
+        </symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24">
+            <path d="M4 6h16M4 12h16M4 18h16" />
+        </symbol>
+        <symbol id="i-sun" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4" />
+            <path
+                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+        </symbol>
+        <symbol id="i-moon" viewBox="0 0 24 24">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z" />
+        </symbol>
+        <symbol id="i-palette" viewBox="0 0 24 24">
+            <path
+                d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" />
+            <circle cx="13.5" cy="6.5" r=".6" fill="currentColor" />
+            <circle cx="17.5" cy="10.5" r=".6" fill="currentColor" />
+            <circle cx="6.5" cy="12.5" r=".6" fill="currentColor" />
+            <circle cx="8.5" cy="7.5" r=".6" fill="currentColor" />
+        </symbol>
+    </svg>
+
+    <div id="site-header"></div>
+
+    <main class="catalog">
+        <section class="catsec">
+            <div class="wrap">
+                <h1 class="ptitle">Dental equipment &amp; supplies</h1>
+                <div id="tools">
+                    <div class="ctools">
+                        <div class="sbox"><input id="q" type="search" placeholder="Search products or brands…"
+                                autocomplete="off"></div>
+                        <select class="sel" id="sort" aria-label="Sort products">
+                            <option value="best">Popular</option>
+                            <option value="az">A–Z</option>
+                            <option value="za">Z–A</option>
+                        </select>
+                    </div>
+                    <div class="chips" id="chips"></div>
+                    <div class="chips subchips" id="subchips" hidden></div>
+                </div>
+                <div class="meta"><span id="count"></span><button class="clr" id="clear" hidden>Clear filters</button>
+                </div>
+                <div class="prods" id="prods"></div>
+            </div>
+        </section>
+
+        <section class="ctaband">
+            <div class="wrap">
+                <h2>Can’t find what you’re looking for?</h2>
+                <p class="lead" style="margin:0 auto">We can source most dental equipment and materials. Tell us what
+                    you need and we’ll get back to you with a quote.</p>
+                <div class="cta">
+                    <a href="index.html#quote" class="btn">Request a Quote</a>
+                    <button class="btn wa" onclick="waGeneral()">Chat on WhatsApp</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="products.js"></script>
+    <script src="layout.js"></script>
+    <script>
+        // ---- Catalogue: filter by category / search / sort, synced to the URL (?cat=Handpieces&q=led&sort=az)
+        const $ = id => document.getElementById(id);
+        const norm = s => (s || "").toLowerCase().trim();
+        const esc = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+
+        const qs = new URLSearchParams(location.search);
+        const startCat = cats.find(c => norm(c.name) === norm(qs.get("cat")));
+        const state = {
+            cat: startCat ? startCat.name : "All",
+            sub: (startCat && startCat.subs.find(s => norm(s) === norm(qs.get("sub")))) || "",
+            q: qs.get("q") || "",
+            sort: ["best", "az", "za"].includes(qs.get("sort")) ? qs.get("sort") : "best"
+        };
+
+        // category chips (with counts)
+        const chipsEl = $("chips");
+        ["All", ...cats.map(c => c.name)].forEach(name => {
+            const b = document.createElement("button");
+            b.className = "fc"; b.dataset.c = name;
+            const n = name === "All" ? products.length : products.filter(p => p.c === name).length;
+            b.innerHTML = esc(name) + ' <span class="n">' + n + "</span>";
+            b.onclick = () => { state.cat = name; state.sub = ""; render(); };
+            chipsEl.appendChild(b);
+        });
+
+        // subcategory chips: only shown when the chosen category has subcategories
+        const subsEl = $("subchips");
+        function renderSubs() {
+            const c = cats.find(c => c.name === state.cat);
+            const subs = c ? c.subs : [];
+            subsEl.hidden = !subs.length;
+            subsEl.innerHTML = "";
+            if (!subs.length) return;
+            ["", ...subs].forEach(s => {
+                const b = document.createElement("button");
+                b.className = "fc" + (state.sub === s ? " on" : "");
+                const n = products.filter(p => p.c === c.name && (!s || p.s === s)).length;
+                b.innerHTML = esc(s || "All " + c.name) + ' <span class="n">' + n + "</span>";
+                b.onclick = () => { state.sub = s; render(); };
+                subsEl.appendChild(b);
+            });
+        }
+
+        const clearAll = () => { state.cat = "All"; state.sub = ""; state.q = ""; $("q").value = ""; render(); };
+
+        function filtered() {
+            const words = norm(state.q).split(/\s+/).filter(Boolean);
+            const list = products.map((p, i) => ({ p, i })).filter(({ p }) => {
+                if (state.cat !== "All" && p.c !== state.cat) return false;
+                if (state.sub && p.s !== state.sub) return false;
+                const hay = norm([p.n, p.b, p.c, p.s, p.d].join(" "));
+                return words.every(w => hay.includes(w));
+            });
+            list.sort((a, b) =>
+                state.sort === "az" ? a.p.n.localeCompare(b.p.n) :
+                    state.sort === "za" ? b.p.n.localeCompare(a.p.n) :
+                        ((b.p.best ? 1 : 0) - (a.p.best ? 1 : 0)) || a.i - b.i);
+            return list.map(x => x.p);
+        }
+
+        function render() {
+            const list = filtered();
+            renderSubs();
+
+            // chips: active state + keep the active chip visible in the horizontal scroller (mobile)
+            chipsEl.querySelectorAll(".fc").forEach(b => {
+                const on = b.dataset.c === state.cat;
+                b.classList.toggle("on", on);
+                if (on && chipsEl.scrollWidth > chipsEl.clientWidth)
+                    chipsEl.scrollTo({ left: b.offsetLeft - (chipsEl.clientWidth - b.offsetWidth) / 2, behavior: "smooth" });
+            });
+
+            // result line
+            const n = list.length;
+            $("count").textContent = n + " product" + (n === 1 ? "" : "s") +
+                (state.cat !== "All" ? " in " + state.cat + (state.sub ? " › " + state.sub : "") : "") +
+                (state.q.trim() ? " matching “" + state.q.trim() + "”" : "");
+            $("clear").hidden = state.cat === "All" && !state.sub && !state.q.trim();
+
+
+            // grid
+            $("prods").innerHTML = n ? list.map((p, i) =>
+                `<div class="pc" style="animation-delay:${Math.min(i, 12) * .04}s">
+   <a href="product.html?p=${slug(p.n)}" class="pimg" style="--tint:${catColors[p.c] || '#c1ebe9'}">${p.t ? `<em class="${p.t === 'New' ? 'new' : ''}">${esc(p.t)}</em>` : ""}${pimg(p)}</a>
+   <div class="pb"><small>${esc(p.b)} · ${esc(p.c)}</small><h3><a href="product.html?p=${slug(p.n)}">${esc(p.n)}</a></h3>
+   <button class="btn wa" data-wa="${esc(p.n)}">Enquire on WhatsApp</button></div>
+ </div>`).join("") :
+                `<div class="empty"><h3>No products found</h3>
+   <p class="lead" style="margin:0 auto 14px">Try a different search or category, or tell us what you need and we’ll source it for you.</p>
+   <button class="btn wa" data-ask="1">Ask on WhatsApp</button><button class="btn ghost" data-clear="1">Clear filters</button></div>`;
+
+            // keep the URL shareable (?cat=...), and the tab title meaningful
+            const u = new URLSearchParams();
+            if (state.cat !== "All") u.set("cat", state.cat);
+            if (state.sub) u.set("sub", state.sub);
+            if (state.q.trim()) u.set("q", state.q.trim());
+            if (state.sort !== "best") u.set("sort", state.sort);
+            try { history.replaceState(null, "", location.pathname + (u.toString() ? "?" + u : "")); } catch (e) { }
+            document.title = (state.sub || (state.cat !== "All" ? state.cat : "")) + (state.cat !== "All" ? " | " : "") + "Catalogue | Aatmaja Enterprises";
+        }
+
+        $("prods").addEventListener("click", e => {
+            const wa = e.target.closest("[data-wa]");
+            if (wa) return waProduct(wa.dataset.wa);
+            if (e.target.closest("[data-clear]")) return clearAll();
+            if (e.target.closest("[data-ask]"))
+                window.open(wl("Hello, I’m looking for: " + (state.q.trim() || (state.cat !== "All" ? state.cat : "a dental product"))), "_blank");
+        });
+
+
+        // ---- Search box + sort dropdown ----
+        $("q").value = state.q;          // fill the box when arriving from ?q=...
+        $("sort").value = state.sort;    // keep the dropdown in sync with ?sort=...
+
+        let t;
+        $("q").addEventListener("input", e => {
+            state.q = e.target.value;
+            clearTimeout(t);
+            t = setTimeout(render, 120);  // small delay so it doesn't redraw on every keystroke
+        });
+        $("q").addEventListener("keydown", e => {
+            if (e.key === "Enter") { e.preventDefault(); clearTimeout(t); render(); }
+        });
+        $("sort").addEventListener("change", e => { state.sort = e.target.value; render(); });
+
+        render();
+
+        // arriving from a home-page category card on a phone: jump straight to the filters
+        if (startCat && matchMedia("(max-width:820px)").matches)
+            setTimeout(() => $("tools").scrollIntoView(), 60);
+
+    </script>
+</body>
+
+</html>

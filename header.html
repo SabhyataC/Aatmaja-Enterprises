@@ -1,0 +1,35 @@
+
+
+<nav class="bar">
+    <div class="wrap">
+        <a href="index.html" class="logo">
+            <img src="logo.jpeg" alt="Aatmaja Enterprises" onerror="this.style.display='none'">
+            <b>Aatmaja Enterprises</b>
+        </a>
+        <div class="links" id="links">
+            <div class="dd" id="catDD">
+                <a href="index.html#categories" class="ddt">Categories</a>
+                <div class="ddm" id="catMenu"></div>
+            </div>
+            <a href="index.html#bestsellers">Best Sellers</a>
+            <a href="catalog2.html" data-page="catalog2.html">Catalogue</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+        <form class="search" id="homeSearch" role="search">
+            <input id="homeQ" type="search" placeholder="Search products…" aria-label="Search products"
+                autocomplete="off">
+            <button type="submit" class="sgo" aria-label="Search">
+                <svg class="i" viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="8" />
+                    <path d="m21 21-4.3-4.3" />
+                </svg>
+            </button>
+        </form>
+        <a href="index.html#quote" class="btn nbtn">Request a Quote</a>
+        <button class="burger" aria-label="Menu" onclick="document.getElementById('links').classList.toggle('open')">
+            <svg class="i" viewBox="0 0 24 24">
+                <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+        </button>
+    </div>
+</nav>
