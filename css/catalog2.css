@@ -1451,3 +1451,16 @@
             background: #b0e7e4;
             box-shadow: 0 14px 28px -12px #b0e7e4;
         }
+
+        .blabel {
+            margin: 14px 0 8px;
+            font-size: .78rem;
+            font-weight: 700;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+            color: var(--muted)
+        }
+
+        .fc.zero:not(.on) {
+            opacity: .45
+        }

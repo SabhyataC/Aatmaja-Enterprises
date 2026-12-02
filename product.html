@@ -110,12 +110,16 @@
             $("pd").innerHTML = `
   <div class="gal">
     <div class="pimg" id="mainimg" style="--tint:${catColors[p.c] || '#c1ebe9'}">${p.t ? `<em class="${p.t === 'New' ? 'new' : ''}">${esc(p.t)}</em>` : ""}${pimg(p)}</div>
+
     ${p.img && p.more && p.more.length ? `<div class="thumbs">${[p.img, ...p.more].map((n, i) => `<button type="button" class="th${i ? "" : " on"}" data-b="${esc(n)}" aria-label="Photo ${i + 1}">${pimgOf(n, p.n)}</button>`).join("")}</div>` : ""}
   </div>
   <div class="info">
     <small>${esc(p.b)}</small>
     <h1>${esc(p.n)}</h1>
     <div class="tags"><span>${esc(p.c)}</span>${p.s ? `<span>${esc(p.s)}</span>` : ""}</div>
+
+    ${p.d ? `<p class="desc">${esc(p.d)}</p>` : ""} 
+    
     <div class="acts">
       <button class="btn wa" data-wa="${esc(p.n)}">Enquire on WhatsApp</button>
       <a class="btn ghost" href="index.html#quote">Request a Quote</a>

@@ -368,35 +368,40 @@
             document.addEventListener("click", e => { if (!wrap.contains(e.target)) box.hidden = true; });
         })();
 
-
-        // Brands marquee
+        // Brands marquee: [logo, brand name as used in products.js]
         const brands = [
-            "logos/3m.jpg",
-            "logos/coltene.jpg",
-            "logos/cotisen.jpg",
-            "logos/dpi.jpg",
-            "logos/gc.jpg",
-            "logos/gdc.jpg",
-            "logos/hmd.jpg",
-            "logos/ivoclar.jpg",
-            "logos/maarc.jpg",
-            "logos/mani.png",
-            "logos/neoendo.jpg",
-            "logos/oro.jpg",
-            "logos/prevest.jpg",
-            "logos/prime.jpg",
-            "logos/safeendo.jpg",
-            "logos/septodont.jpg",
-            "logos/shofu.jpg",
-            "logos/sureendo.png",
-            "logos/ultradent.png",
-            "logos/wizdent.jpg",
-            "logos/zhermack.jpg"
+            ["logos/3m.jpg", "3M"],
+            ["logos/coltene.jpg", "Coltene"],
+            ["logos/Cotisen.jpg", "Cotisen"],
+            ["logos/dpi.jpg", "DPI"],
+            ["logos/gc.jpg", "GC"],
+            ["logos/gdc.jpg", "GDC"],
+            ["logos/hmd.jpg", "HMD"],
+            ["logos/ivoclar.jpg", "Ivoclar"],
+            ["logos/maarc.jpg", "Maarc"],
+            ["logos/mani.png", "Mani"],
+            ["logos/neoendo.jpg", "NeoEndo"],
+            ["logos/oro.jpg", "Oro"],
+            ["logos/prevest.jpg", "Prevest"],
+            ["logos/prime.jpg", "Prime"],
+            ["logos/safeendo.jpg", "SafeEndo"],
+            ["logos/septodont.jpg", "Septodont"],
+            ["logos/shofu.jpg", "Shofu"],
+            ["logos/sureendo.png", "SureEndo"],
+            ["logos/ultradent.png", "Ultradent"],
+            ["logos/wizdent.jpg", "Wizdent"],
+            ["logos/zhermack.jpg", "Zhermack"]
         ];
-        document.getElementById("track").innerHTML = [...brands, ...brands].map((src, i) => {
+        const trackEl = document.getElementById("track");
+        trackEl.innerHTML = [...brands, ...brands].map(([src, name], i) => {
             const dup = i >= brands.length;
-            return `<div class="bd${dup ? " dup" : ""}"${dup ? ' aria-hidden="true"' : ""}><img src="${src}" alt="${dup ? "" : "Brand logo"}" loading="lazy"></div>`;
+            return `<a class="bd${dup ? " dup" : ""}" href="catalog2.html?brand=${encodeURIComponent(name)}"${dup ? ' aria-hidden="true" tabindex="-1"' : ""}><img src="${src}" alt="${dup ? "" : name + " logo"}" loading="lazy"></a>`;
         }).join("");
+        // Phone layout (logo grid): tapping a logo opens the catalogue filtered by that brand.
+        // On desktop the logos are just a scrolling showcase, so the link is switched off.
+        trackEl.addEventListener("click", e => {
+            if (!matchMedia("(max-width:820px)").matches && e.target.closest(".bd")) e.preventDefault();
+        });
 
         // Category tiles
         document.getElementById("bento").innerHTML = cats.map(c =>
