@@ -86,7 +86,47 @@ const products = [
     { n: "Ultradent Opalescence Boost Kit", b: "Ultradent", c: "Endodontics", s: "Bleaching Products", d: "In-office tooth whitening kit", t: "", img: "Whitening/Opalence Boost" },
     { n: "SDI Pola Office Plus Whitening Kit", b: "SDI", c: "Endodontics", s: "Bleaching Products", d: "In-office tooth whitening kit", t: "", img: "Whitening/SDI_Pola_Office_Plus_1_Patient_Kit-2" },
     { n: "SDI Pola Office Whitening Kit", b: "SDI", c: "Endodontics", s: "Bleaching Products", d: "In-office tooth whitening kit", t: "", img: "Whitening/Pola-Office-1-patient-kit" },
-    { n: "Maarc Blitz White Tooth Whitening Kit", b: "Maarc", c: "Endodontics", s: "Bleaching Products", d: "In-office tooth whitening kit", t: "", img: "Whitening/Blitz_White" }
+    { n: "Maarc Blitz White Tooth Whitening Kit", b: "Maarc", c: "Endodontics", s: "Bleaching Products", d: "In-office tooth whitening kit", t: "", img: "Whitening/Blitz_White" },
+
+    // ---- Wizdent: Cements ----
+    { n: "Wizdent Secure Lut 1 GIC", b: "Wizdent", c: "Restorative", s: "Cements", d: "Glass ionomer luting cement, 35gm powder + 21ml liquid", t: "", img: "Wizdent/Wizdent Lute" },
+    { n: "Wizdent Secure GI Fill Extra 9 GIC", b: "Wizdent", c: "Restorative", s: "Cements", d: "Glass ionomer restorative cement, 15gm powder + 7ml liquid", t: "", img: "Wizdent/Wizdent 9" },
+
+    // ---- Wizdent: Resin Cements ----
+    { n: "Wizdent Secure Lute RMGI", b: "Wizdent", c: "Restorative", s: "Resin Cements", d: "Resin-modified glass ionomer luting cement, 15gm powder + 7ml liquid", t: "", img: "Wizdent/Wizdent Lute RMGI" },
+    { n: "Wizdent Secure Lute RMGI Liquid", b: "Wizdent", c: "Restorative", s: "Resin Cements", d: "RMGI luting cement liquid, 7ml", t: "", img: "Wizdent/Wizdent RMGI Liquid" },
+    { n: "Wizdent Secure GI Fill LC", b: "Wizdent", c: "Restorative", s: "Resin Cements", d: "Light-cure resin reinforced glass ionomer, 15gm powder + 6ml liquid", t: "", img: "Wizdent/Wizdent GI Fill LC" },
+    { n: "Wizdent Wonder Lute Universal", b: "Wizdent", c: "Restorative", s: "Resin Cements", d: "Universal resin luting cement, 5ml", t: "", img: "Wizdent/Wizdent Lute Universal", more: ["Wizdent Lue Universal"] },
+
+    // ---- Wizdent: Bond ----
+    { n: "Wizdent Wonder Bond TE", b: "Wizdent", c: "Restorative", s: "Bond & Etchant", d: "5th generation total-etch bonding agent, 5ml", t: "", img: "Wizdent/Wizdent Bond TE" },
+    { n: "Wizdent Wonder Bond SE Universal", b: "Wizdent", c: "Restorative", s: "Bond & Etchant", d: "Universal self-etch bonding agent, 5ml", t: "", img: "Wizdent/Wizdent Bond SE" },
+
+    // ---- Wizdent: Composite ----
+    { n: "Wizdent Wonder Pro Fill Universal Composite", b: "Wizdent", c: "Restorative", s: "Composite", d: "Universal light-cure composite, 4gm", t: "", img: "Wizdent/Wizdent Pro Fill" },
+    { n: "Wizdent Wonder Bulk Fill Universal Composite", b: "Wizdent", c: "Restorative", s: "Composite", d: "Bulk fill universal composite, 4gm", t: "", img: "Wizdent/Wizdent Bulk Fill" },
+    { n: "Wizdent Wonder Flow Flowable Composite", b: "Wizdent", c: "Restorative", s: "Composite", d: "Light-cure flowable composite, 2gm", t: "", img: "Wizdent/Wizdent Wonder-Flow---Flowable-Composite" },
+    { n: "Wizdent Master Design Universal Composite", b: "Wizdent", c: "Restorative", s: "Composite", d: "Universal nano-hybrid composite, 3gm", t: "", img: "Wizdent/Wizdent Master Design" },
+    { n: "Wizdent Secure Core Z Self Adhesive Bulk Fill", b: "Wizdent", c: "Restorative", s: "Composite", d: "Self-adhesive bulk fill material, 15gm powder + 10ml liquid", t: "", img: "Wizdent/Wizdent Core Z" },
+
+    // ---- Wizdent: Post & Core ----
+    { n: "Wizdent Edge DC 3in1 Core & Resin Cement", b: "Wizdent", c: "Endodontics", s: "Post & Core", d: "3-in-1 core build-up and resin cement, 5ml", t: "", img: "Wizdent/Wizdent Edge" },
+
+    // ---- 3M: Bond ----
+    { n: "3M ESEP Single Bond Universal", b: "3M", c: "Restorative", s: "Bond & Etchant", d: "Universal adhesive, 3ml", t: "", img: "3M/3M Single Bond" },
+
+    // ---- 3M: Cements ----
+    { n: "3M Relyx Luting 2 Cartridge", b: "3M", c: "Restorative", s: "Cements", d: "Resin-modified glass ionomer luting cement, 11g", t: "", img: "3M/relyx_luting_2 (1)" },
+    { n: "3M Ketac Molar GI Restorative", b: "3M", c: "Restorative", s: "Cements", d: "Glass ionomer restorative, 15gm powder + 7.8ml liquid", t: "", img: "3M/Ketack Molar" },
+
+    // ---- 3M: Composite ----
+    { n: "3M Filtek Supreme LC Flow", b: "3M", c: "Restorative", s: "Composite", d: "Light-cure flowable composite, 2gm", t: "", img: "3M/3M Filtek Suprime F..." },
+    { n: "3M Filtek Z350 XT Universal Nanofil Restorative", b: "3M", c: "Restorative", s: "Composite", d: "Universal nanofilled restorative composite, 4gm", t: "", img: "3M/3M Z350 Composite", more: ["3M/3M Z350Composite", "3M/3M Z350 Kit", "3M/3M Filtek Z350", "3M/3m-z350xt-restorati..."] },
+    { n: "3M Filtek Z250 XT Universal Nanohybrid Restorative", b: "3M", c: "Restorative", s: "Composite", d: "Universal nanohybrid restorative composite, 3gm", t: "", img: "3M/3M Z250 Kit", more: ["3M/3m-filtek-z250-xt-s...", "3M/3m-filtek-z250-xt-s..."] },
+    { n: "3M P60 Micro Hybrid Posterior Restorative", b: "3M", c: "Restorative", s: "Composite", d: "Posterior restorative composite, 4gm", t: "", img: "3M/3M P60", more: ["3M/3M P60 2"] },
+
+    // ---- 3M: Impression Material ----
+    { n: "3M ESEP Express Soft Putty", b: "3M", c: "Restorative", s: "Impression Material", d: "VPS putty impression material, 250ml catalyst + 25ml base", t: "", img: "3M/3M Soft Putty" }
 ];
 
 // ---- Product photos ----
